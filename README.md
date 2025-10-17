@@ -1,0 +1,2 @@
+# Data-Analysis-on-Credit-Risk-Scoring-Project-Using-Machine-Learning-Python.
+Financial institutions face rising risks from loan defaults due to inaccurate risk assessment. Traditional credit scoring methods fail to capture complex financial behavior patterns. Predict probability borrower will have serious delinquency in the next 2 years. Minimize expected loss; prioritize recall for top-risk decile.
